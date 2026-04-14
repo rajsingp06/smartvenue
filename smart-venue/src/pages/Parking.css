@@ -1,0 +1,114 @@
+.parking-page {
+  padding-top: calc(var(--nav-height) + 2rem);
+}
+
+.parking-hero {
+  padding: 2rem 5%;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.mt-2 { margin-top: 0.5rem; }
+.mt-4 { margin-top: 1rem; }
+.mt-6 { margin-top: 2rem; }
+.mb-4 { margin-bottom: 1.5rem; }
+
+.parking-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  padding: 0 5% 4rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .parking-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.lot-card {
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  border: 1px solid var(--glass-border);
+}
+
+.lot-card:hover {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.lot-card.active {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: var(--text-primary);
+  transform: translateX(8px);
+}
+
+.lot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.recommended-badge {
+  background-color: var(--color-success);
+  color: var(--color-primary);
+  padding: 0.25rem 0.75rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 20px;
+  letter-spacing: 0.05em;
+}
+
+.lot-progress-container {
+  height: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  margin-bottom: 0.75rem;
+  overflow: hidden;
+}
+
+.lot-progress-bar {
+  height: 100%;
+  transition: width 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lot-footer {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-secondary);
+}
+
+.lot-detail {
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  border-top: 4px solid var(--text-primary); /* Bold accent top */
+}
+
+.detail-stat {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.detail-icon {
+  color: var(--text-secondary);
+}
+
+.detail-action {
+  display: flex;
+  align-items: center;
+  padding: 1rem 2.5rem;
+  background-color: var(--text-primary);
+  color: var(--color-primary);
+  font-weight: 700;
+}

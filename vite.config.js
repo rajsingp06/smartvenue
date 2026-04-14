@@ -4,4 +4,13 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
+  server: {
+    port: 8080,
+    host: true
+  },
+  preview: {
+    port: 8080,
+    host: true,
+    allowedHosts: true // optional but helps with cloud run preview URLs
+  }
 })
